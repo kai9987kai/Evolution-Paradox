@@ -1,0 +1,9 @@
+{
+  "cpu": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+  "logical_cpus": 8,
+  "ram": 16756944896,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.28120-SP0",
+  "peak_working_set": 42520576,
+  "example_seconds": 0.3931241000100272
+}

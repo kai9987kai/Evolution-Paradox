@@ -1,0 +1,9 @@
+Name                 Stmts   Miss  Cover
+----------------------------------------
+lab.py                  85     27    68%
+scripts\garden.py       46      3    93%
+scripts\horizon.py      37      3    92%
+src\ecology.py         230      0   100%
+src\economy.py          45      0   100%
+----------------------------------------
+TOTAL                  443     33    93%

@@ -1,0 +1,8 @@
+{
+  "population": 16,
+  "ticks": 48,
+  "controller": "welfare",
+  "start": "mixed",
+  "neural": true
+}
+

@@ -1,0 +1,3 @@
+# Preserve original bytes for frozen sources, licensed files and result hashes.
+* -text
+

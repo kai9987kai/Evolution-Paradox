@@ -1,0 +1,265 @@
+{
+  "version": "eco-1",
+  "dataset": "procedural cue streams v1",
+  "defaults": {
+    "ticks": 64,
+    "population": 20,
+    "controller": "none",
+    "start": "diverse",
+    "hazard": "token",
+    "frequency": 0.19,
+    "damage": 1.6,
+    "recovery": 0.48,
+    "adaptation": 0.15,
+    "immune_cost": 0.12,
+    "tradeoff": 0.32,
+    "mutation": 0.18,
+    "volatility": 0.12,
+    "changing": true,
+    "acquired": false,
+    "neural": false,
+    "cooperate": true,
+    "strength": 1.0,
+    "reward": 1.0,
+    "capacity": 1.0
+  },
+  "cells": {
+    "smoke": {
+      "smoke": {
+        "ticks": 20,
+        "population": 8
+      }
+    },
+    "pilot": {
+      "neutral": {},
+      "rigid": {
+        "controller": "rigid"
+      },
+      "diversity": {
+        "controller": "diversity"
+      }
+    },
+    "primary": {
+      "none-homogeneous-stable": {
+        "controller": "none",
+        "start": "homogeneous",
+        "changing": false
+      },
+      "none-homogeneous-changing": {
+        "controller": "none",
+        "start": "homogeneous",
+        "changing": true
+      },
+      "none-diverse-stable": {
+        "controller": "none",
+        "start": "diverse",
+        "changing": false
+      },
+      "none-diverse-changing": {
+        "controller": "none",
+        "start": "diverse",
+        "changing": true
+      },
+      "rigid-homogeneous-stable": {
+        "controller": "rigid",
+        "start": "homogeneous",
+        "changing": false
+      },
+      "rigid-homogeneous-changing": {
+        "controller": "rigid",
+        "start": "homogeneous",
+        "changing": true
+      },
+      "rigid-diverse-stable": {
+        "controller": "rigid",
+        "start": "diverse",
+        "changing": false
+      },
+      "rigid-diverse-changing": {
+        "controller": "rigid",
+        "start": "diverse",
+        "changing": true
+      },
+      "diversity-homogeneous-stable": {
+        "controller": "diversity",
+        "start": "homogeneous",
+        "changing": false
+      },
+      "diversity-homogeneous-changing": {
+        "controller": "diversity",
+        "start": "homogeneous",
+        "changing": true
+      },
+      "diversity-diverse-stable": {
+        "controller": "diversity",
+        "start": "diverse",
+        "changing": false
+      },
+      "diversity-diverse-changing": {
+        "controller": "diversity",
+        "start": "diverse",
+        "changing": true
+      }
+    },
+    "controls": {
+      "baseline": {},
+      "controller-productivity": {
+        "controller": "productivity"
+      },
+      "controller-welfare": {
+        "controller": "welfare"
+      },
+      "controller-evolvability": {
+        "controller": "evolvability"
+      },
+      "controller-novelty": {
+        "controller": "novelty"
+      },
+      "controller-qd": {
+        "controller": "qd"
+      },
+      "controller-learned": {
+        "controller": "learned"
+      },
+      "tradeoff-0": {
+        "tradeoff": 0
+      },
+      "tradeoff-1.2": {
+        "tradeoff": 1.2
+      },
+      "mutation-0.03": {
+        "mutation": 0.03
+      },
+      "mutation-0.45": {
+        "mutation": 0.45
+      },
+      "volatility-0.02": {
+        "volatility": 0.02
+      },
+      "volatility-0.4": {
+        "volatility": 0.4
+      },
+      "damage-0.8": {
+        "damage": 0.8
+      },
+      "damage-2.8": {
+        "damage": 2.8
+      },
+      "recovery-0.25": {
+        "recovery": 0.25
+      },
+      "recovery-0.8": {
+        "recovery": 0.8
+      },
+      "adaptation-0.03": {
+        "adaptation": 0.03
+      },
+      "adaptation-0.6": {
+        "adaptation": 0.6
+      },
+      "capacity-0.5": {
+        "capacity": 0.5
+      },
+      "capacity-1.5": {
+        "capacity": 1.5
+      },
+      "start-mixed": {
+        "start": "mixed"
+      },
+      "cooperate-False": {
+        "cooperate": false
+      },
+      "neural-True": {
+        "neural": true
+      },
+      "acquired-True": {
+        "acquired": true
+      },
+      "weather-0.07-0.02": {
+        "hazard": "weather",
+        "frequency": 0.07,
+        "immune_cost": 0.02
+      },
+      "weather-0.07-0.35": {
+        "hazard": "weather",
+        "frequency": 0.07,
+        "immune_cost": 0.35
+      },
+      "weather-0.19-0.02": {
+        "hazard": "weather",
+        "frequency": 0.19,
+        "immune_cost": 0.02
+      },
+      "weather-0.19-0.35": {
+        "hazard": "weather",
+        "frequency": 0.19,
+        "immune_cost": 0.35
+      },
+      "weather-0.38-0.02": {
+        "hazard": "weather",
+        "frequency": 0.38,
+        "immune_cost": 0.02
+      },
+      "weather-0.38-0.35": {
+        "hazard": "weather",
+        "frequency": 0.38,
+        "immune_cost": 0.35
+      },
+      "token-0.07-0.02": {
+        "hazard": "token",
+        "frequency": 0.07,
+        "immune_cost": 0.02
+      },
+      "token-0.07-0.35": {
+        "hazard": "token",
+        "frequency": 0.07,
+        "immune_cost": 0.35
+      },
+      "token-0.19-0.02": {
+        "hazard": "token",
+        "frequency": 0.19,
+        "immune_cost": 0.02
+      },
+      "token-0.19-0.35": {
+        "hazard": "token",
+        "frequency": 0.19,
+        "immune_cost": 0.35
+      },
+      "token-0.38-0.02": {
+        "hazard": "token",
+        "frequency": 0.38,
+        "immune_cost": 0.02
+      },
+      "token-0.38-0.35": {
+        "hazard": "token",
+        "frequency": 0.38,
+        "immune_cost": 0.35
+      },
+      "free": {
+        "hazard": "none"
+      },
+      "neural_acquired": {
+        "neural": true,
+        "acquired": true
+      },
+      "weak": {
+        "controller": "rigid",
+        "strength": 0.35
+      },
+      "low_reward": {
+        "controller": "productivity",
+        "reward": 0.35
+      }
+    }
+  },
+  "probes": {
+    "terminal": "balanced temporal equivalence, seed XOR 889911",
+    "support": 4,
+    "late": 12
+  },
+  "architectures": [
+    "four-entry cue table",
+    "four-weight reward-gated tanh readout",
+    "Sonapse-LAB 4x2 softmax (supplement)"
+  ]
+}
